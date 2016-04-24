@@ -50,6 +50,6 @@ La simulazione è continuamente in esecuzione.
 * Sarebbe opportuno raccogliere delle statistiche (es. numero di viaggi)?
 * Bisogna introdurre delle animazioni nella rappresentazione grafica?
 
-## UC1: Esecuzione della simulazione
+## UC2: Avviamento
 ### Formato breve
 Le entità simulate vengono inizializzate e la simulazione viene avviata.
