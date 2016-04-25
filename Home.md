@@ -7,5 +7,7 @@ Documenti
 * [[Modello di dominio]]
 * [[Modello di progetto]]
 
+Il progetto è incompleto e l' [[Esercitazione]] consiste proprio nel suo completamento. 
+
 
 
